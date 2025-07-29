@@ -1,7 +1,6 @@
 'use client';
 
 import React, { useEffect, useState } from 'react';
-import ChipSVG from './components/ChipSVG';
 import PreOrderForm from './components/PreOrderForm';
 
 export default function Home() {
@@ -207,7 +206,7 @@ export default function Home() {
           </div>
           <div className="glass p-8 rounded-lg hover:shadow-2xl transition-shadow duration-200">
             <h3 className="text-xl font-semibold chip-text mb-4">No Bypass</h3>
-            <p className="text-[#D3D3D3] leading-relaxed">Unlike screen time apps, there's no "ignore" or "extend" option to cheat your focus.</p>
+            <p className="text-[#D3D3D3] leading-relaxed">Unlike screen time apps, there's no &quot;ignore&quot; or &quot;extend&quot; option to cheat your focus.</p>
           </div>
           <div className="glass p-8 rounded-lg hover:shadow-2xl transition-shadow duration-200">
             <h3 className="text-xl font-semibold chip-text mb-4">Premium Design</h3>
