@@ -1,0 +1,23 @@
+00:00:00.093315 VirtualBox GUI VM Selector Window 7.0.18 r162988 win.amd64 (May  2 2024 10:02:33) release log
+00:00:00.093316 Log opened 2024-05-09T14:05:24.104918200Z
+00:00:00.093317 Build Type: release
+00:00:00.093319 OS Product: Windows 10
+00:00:00.093320 OS Release: 10.0.19045
+00:00:00.093320 OS Service Pack: 
+00:00:00.170216 DMI Product Name: System Product Name
+00:00:00.172640 DMI Product Version: System Version
+00:00:00.172651 Firmware type: BIOS
+00:00:00.172655 Host RAM: 16175MB (15.7GB) total, 415MB available
+00:00:00.172658 Executable: C:\Program Files\Oracle\VirtualBox\VirtualBox.exe
+00:00:00.172658 Process ID: 4868
+00:00:00.172658 Package type: WINDOWS_64BITS_GENERIC
+00:00:00.172756 Qt version: 5.15.2
+00:00:00.173180 GUI: UIMediumEnumerator: Initial medium-enumeration finished!
+00:00:00.325306 GUI: UIMediumEnumerator: Medium-enumeration started...
+00:00:00.325326 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:00:05.584424 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:01:35.073013 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:01:47.767664 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:02:57.375127 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:05:27.238668 GUI: UICommon: Commit data request...
+00:05:27.247698 GUI: UICommon: Handling aboutToQuit request..

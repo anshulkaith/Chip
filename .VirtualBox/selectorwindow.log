@@ -1,0 +1,86 @@
+00:00:00.519128 VirtualBox GUI VM Selector Window 7.0.18 r162988 win.amd64 (May  2 2024 10:02:33) release log
+00:00:00.519130 Log opened 2025-07-22T17:14:31.201759100Z
+00:00:00.519130 Build Type: release
+00:00:00.519132 OS Product: Windows 10
+00:00:00.519133 OS Release: 10.0.19045
+00:00:00.519133 OS Service Pack: 
+00:00:00.526720 DMI Product Name: System Product Name
+00:00:00.529121 DMI Product Version: System Version
+00:00:00.529130 Firmware type: BIOS
+00:00:00.529134 Host RAM: 16175MB (15.7GB) total, 8883MB (8.6GB) available
+00:00:00.529137 Executable: C:\Program Files\Oracle\VirtualBox\VirtualBox.exe
+00:00:00.529138 Process ID: 2636
+00:00:00.529138 Package type: WINDOWS_64BITS_GENERIC
+00:00:00.529231 Qt version: 5.15.2
+00:00:00.530242 GUI: UIMediumEnumerator: Initial medium-enumeration finished!
+00:00:00.558612 GUI: UIMediumEnumerator: Medium-enumeration started...
+00:00:01.400830 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:03:26.736173 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:05:11.700556 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:05:15.767854 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:05:17.815209 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:05:58.691875 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:06:00.284113 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:06:01.394751 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:06:02.330326 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:06:10.393209 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:06:12.489713 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:06:18.814935 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:06:22.597491 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:06:25.738005 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:06:27.862348 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:06:35.158917 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:06:36.704478 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:06:38.393714 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:06:38.739018 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:06:43.662769 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:06:48.517804 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:06:49.270725 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:06:49.830992 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:06:53.142814 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:07:24.801715 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:07:27.269536 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:07:28.754669 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:07:29.536189 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:08:46.223753 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:08:48.159291 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:08:53.145451 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:08:58.173244 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:09:02.376829 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:09:03.111832 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:09:03.581392 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:09:05.770653 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:09:06.704938 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:09:14.736342 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:09:16.769489 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:10:43.784263 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:10:46.797893 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:10:47.521692 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:10:48.032027 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:10:49.126318 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:10:50.095085 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:10:51.361287 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:10:52.034620 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:10:54.971717 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:11:38.065037 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:11:40.377047 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:11:45.221268 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:11:46.127210 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:14:26.221307 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:22:03.262486 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:22:05.060530 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:22:53.581369 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:23:28.502555 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:23:31.113395 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:23:35.891994 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:23:39.192238 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:23:45.082124 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:23:45.864821 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:23:46.268843 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:23:52.440447 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:24:00.954549 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:24:02.972144 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:24:10.298236 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:27:28.818358 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:32:17.027573 GUI: UICommon: Handling aboutToQuit request..
+00:32:17.615844 GUI: UICommon: aboutToQuit request handled!

@@ -1,0 +1,328 @@
+00:00:00.003711 main     VirtualBox COM Server 7.0.18 r162988 win.amd64 (May  2 2024 10:02:33) release log
+00:00:00.003713 main     Log opened 2025-07-22T17:14:30.906966800Z
+00:00:00.003713 main     Build Type: release
+00:00:00.003717 main     OS Product: Windows 10
+00:00:00.003717 main     OS Release: 10.0.19045
+00:00:00.003718 main     OS Service Pack: 
+00:00:00.037681 main     DMI Product Name: System Product Name
+00:00:00.044195 main     DMI Product Version: System Version
+00:00:00.044393 main     Firmware type: BIOS
+00:00:00.044399 main     Host RAM: 16175MB (15.7GB) total, 8895MB (8.6GB) available
+00:00:00.044404 main     Executable: C:\Program Files\Oracle\VirtualBox\VBoxSVC.exe
+00:00:00.044404 main     Process ID: 12992
+00:00:00.044404 main     Package type: WINDOWS_64BITS_GENERIC
+00:00:00.089661          VirtualBox: object creation starts
+00:00:00.090817          Home directory: 'C:\Users\User\.VirtualBox'
+00:00:00.091371          Installed Drivers:
+00:00:00.092640            C:\Windows\system32\DRIVERS\VBoxNetLwf.sys (Version: 7.0.18.12988)
+00:00:00.092976            C:\Windows\system32\DRIVERS\VBoxUSBMon.sys (Version: 7.0.18.12988)
+00:00:00.093203            C:\Windows\system32\DRIVERS\VBoxSup.sys (Version: 7.0.18.12988)
+00:00:00.106747          Loading settings file "C:\Users\User\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:00.112107          usbLibGetDevices: Starting USB device enumeration
+00:00:00.141426          Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&150e5a2f&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 2
+00:00:00.142676          usbLibGetDevices: Found 5 USB devices, 0 captured
+00:00:00.143283          USB: Unknown USB device detected (idVendor: 0x2357, idProduct: 0x0604)
+00:00:00.216345          HostDnsMonitor: initializing
+00:00:00.219699          HostDnsMonitor: updating information
+00:00:00.220262          HostDnsMonitor: old information
+00:00:00.220263            no server entries
+00:00:00.220263            no domain set
+00:00:00.220264            no search string entries
+00:00:00.220264          HostDnsMonitor: new information
+00:00:00.220264            server 1: 192.168.1.1
+00:00:00.220265            no domain set
+00:00:00.220265            no search string entries
+00:00:00.225624          VD: VDInit finished with VINF_SUCCESS
+00:00:00.248680          Loading settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:00:00.257800          VirtualBox: object created
+00:00:00.315274          Saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:00.318462          Finished saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml"
+00:00:00.318565          Saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:00.321675          Finished saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml"
+00:00:00.321790          Saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:00.325132          Finished saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml"
+00:00:01.195445          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is PoweredOff)}, preserve=false aResultDetail=0
+00:01:06.946278          Launched VM: 61060720 pid: 17308 (0x439c) frontend: GUI/Qt name: kali-linux-2024.1-virtualbox-amd64
+00:01:06.955384          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is PoweredOff)}, preserve=false aResultDetail=0
+00:01:10.440282          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is PoweredOff)}, preserve=false aResultDetail=0
+00:01:10.768968          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={70401eef-c8e9-466b-9660-45cb3e9979e4} aComponent={ExtPackManagerWrap} aText={No extension pack by the name 'Oracle VM VirtualBox Extension Pack' was found}, preserve=false aResultDetail=0
+00:01:19.385878          Saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:01:19.389050          Finished saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml"
+00:01:19.398688          ERROR [COM]: aRC=VBOX_E_IPRT_ERROR (0x80bb0005) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={SessionMachine} aText={Saved screenshot data is not available (VERR_NOT_SUPPORTED)}, preserve=false aResultDetail=-37
+00:01:21.918502 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:01:21.948002 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&150e5a2f&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 2
+00:01:21.948105 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+00:01:22.048517 SVCHelper Saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:01:22.051832 SVCHelper Finished saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml"
+00:01:22.052188 SVCHelper Saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:01:22.055135 SVCHelper Finished saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml"
+00:01:22.055520 SVCHelper Saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:01:22.058368 SVCHelper Finished saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml"
+00:01:22.058754 SVCHelper Saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:01:22.061884 SVCHelper Finished saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml"
+00:01:22.062340 SVCHelper Saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:01:22.065727 SVCHelper Finished saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml"
+00:01:22.199841          Saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:01:22.203062          Finished saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml"
+00:01:22.203500          Saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:01:22.207025          Finished saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml"
+00:01:22.207372          Saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:01:22.210460          Finished saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml"
+00:01:22.210853          Saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:01:22.214052          Finished saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml"
+00:01:22.214559          Saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:01:22.218009          Finished saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml"
+00:01:22.218454          Saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:01:22.221547          Finished saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml"
+00:01:22.339055          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Starting)}, preserve=false aResultDetail=0
+00:01:22.504550 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:01:22.534151 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&150e5a2f&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 2
+00:01:22.534278 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+00:01:22.934673          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={ad47ad09-787b-44ab-b343-a082a3f2dfb1} aComponent={MediumWrap} aText={Property 'CRYPT/KeyId' does not exist}, preserve=false aResultDetail=0
+00:01:22.949454          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:01:23.392792 dns-monitor HostDnsMonitor: updating information
+00:01:23.392816 dns-monitor HostDnsMonitor: unchanged
+00:03:15.452756          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={SessionMachine} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:03:26.506303          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:03:26.510643          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:03:26.516399          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:03:42.511893          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={SessionMachine} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:04:20.976222          Saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:04:20.980150          Finished saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml"
+00:05:11.427445          ERROR [COM]: aRC=VBOX_E_IPRT_ERROR (0x80bb0005) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={SessionMachine} aText={Saved screenshot data is not available (VERR_NOT_SUPPORTED)}, preserve=false aResultDetail=-37
+00:05:11.453526          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:05:11.474559          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:05:11.481111          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:05:15.526689          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:05:15.544576          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:05:15.547970          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:05:17.572689          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:05:17.592194          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:05:17.595316          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:05:58.463051          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:05:58.467335          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:05:58.472567          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:06:00.056510          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:06:00.060851          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:06:00.064302          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:06:01.167486          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:06:01.171567          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:06:01.175024          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:06:02.103343          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:06:02.107211          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:06:02.110567          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:06:10.165970          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:06:10.169782          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:06:10.173384          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:06:12.262227          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:06:12.266464          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:06:12.269797          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:06:14.635197          Saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:06:14.641797          Finished saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml"
+00:06:14.642450          Saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:06:14.646009          Finished saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml"
+00:06:18.586842          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:06:18.591006          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:06:18.595434          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:06:22.370056          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:06:22.374129          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:06:22.377707          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:06:25.510563          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:06:25.514598          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:06:25.518272          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:06:27.634892          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:06:27.638934          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:06:27.642623          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:06:34.931798          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:06:34.935683          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:06:34.938984          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:06:36.477468          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:06:36.481385          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:06:36.484517          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:06:38.166747          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:06:38.170609          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:06:38.173768          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:06:38.512165          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:06:38.515790          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:06:38.519075          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:06:43.433726          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:06:43.438171          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:06:43.442848          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:06:48.290536          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:06:48.294628          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:06:48.298013          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:06:49.041556          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:06:49.046836          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:06:49.051182          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:06:49.604350          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:06:49.607866          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:06:49.611454          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:06:52.915686          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:06:52.919518          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:06:52.923837          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:07:24.574579          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:07:24.578334          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:07:24.582091          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:07:27.042744          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:07:27.046387          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:07:27.049618          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:07:28.527626          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:07:28.531684          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:07:28.534702          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:07:29.308960          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:07:29.313148          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:07:29.316221          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:07:41.217990          Saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:07:41.221813          Finished saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml"
+00:08:45.995440          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:08:45.999718          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:08:46.003853          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:08:47.932520          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:08:47.936201          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:08:47.939352          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:08:52.918226          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:08:52.922489          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:08:52.925588          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:08:57.946464          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:08:57.950388          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:08:57.953327          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:09:02.150448          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:09:02.154122          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:09:02.156846          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:09:02.883713          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:09:02.888016          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:09:02.892012          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:09:03.353603          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:09:03.358140          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:09:03.361480          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:09:05.541458          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:09:05.545838          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:09:05.550961          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:09:06.477581          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:09:06.481843          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:09:06.485360          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:09:14.509012          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:09:14.512636          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:09:14.516673          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:09:16.541864          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:09:16.546051          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:09:16.549872          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:10:43.555959          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:10:43.559783          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:10:43.564461          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:10:46.571030          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:10:46.574670          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:10:46.577940          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:10:47.292973          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:10:47.297990          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:10:47.301952          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:10:47.805384          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:10:47.809173          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:10:47.812037          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:10:48.900010          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:10:48.903344          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:10:48.906432          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:10:49.868201          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:10:49.871971          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:10:49.875165          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:10:51.133710          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:10:51.137352          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:10:51.141682          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:10:51.807009          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:10:51.811255          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:10:51.814702          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:10:54.744961          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:10:54.748650          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:10:54.751783          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:11:37.837848          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:11:37.842020          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:11:37.845157          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:11:40.150399          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:11:40.154147          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:11:40.157074          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:11:44.994149          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:11:44.998316          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:11:45.001397          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:11:45.900390          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:11:45.904086          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:11:45.907244          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:14:25.993671          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:14:25.997369          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:14:26.001539          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:21:58.172255          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Paused)}, preserve=false aResultDetail=0
+00:22:03.032552          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:22:03.036277          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:22:03.042721          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Paused)}, preserve=false aResultDetail=0
+00:22:03.052985          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Saving)}, preserve=false aResultDetail=0
+00:22:04.807644          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:22:04.811867          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:22:04.813650 SaveState Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:22:04.818331 SaveState Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:22:04.843039          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Saved)}, preserve=false aResultDetail=0
+00:22:05.816826          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Saved)}, preserve=false aResultDetail=0
+00:22:48.115642          Launched VM: 22678608 pid: 1120 (0x460) frontend: GUI/Qt name: kali-linux-2024.1-virtualbox-amd64
+00:22:48.119982          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Saved)}, preserve=false aResultDetail=0
+00:22:51.297242          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Saved)}, preserve=false aResultDetail=0
+00:22:51.639160          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={70401eef-c8e9-466b-9660-45cb3e9979e4} aComponent={ExtPackManagerWrap} aText={No extension pack by the name 'Oracle VM VirtualBox Extension Pack' was found}, preserve=false aResultDetail=0
+00:22:53.161521          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Restoring)}, preserve=false aResultDetail=0
+00:22:53.354383          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:22:53.358024          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:22:53.361436          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Restoring)}, preserve=false aResultDetail=0
+00:22:53.646452          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={ad47ad09-787b-44ab-b343-a082a3f2dfb1} aComponent={MediumWrap} aText={Property 'CRYPT/KeyId' does not exist}, preserve=false aResultDetail=0
+00:22:55.334303          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:22:55.338662          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:22:55.359969          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:23:27.405923          Saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:23:27.409957          Finished saving settings file "C:\Users\User\.VirtualBox\VirtualBox.xml"
+00:23:28.275074          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:23:28.279174          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:23:28.282734          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:23:30.886477          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:23:30.890256          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:23:30.893580          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:23:35.664806          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:23:35.668766          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:23:35.672173          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:23:38.964912          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:23:38.968979          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:23:38.972332          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:23:44.853521          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:23:44.858101          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:23:44.862711          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:23:45.634602          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:23:45.641526          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:23:45.645175          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:23:46.041325          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:23:46.045605          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:23:46.049293          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:23:52.213020          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:23:52.216852          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:23:52.220932          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:24:00.727215          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:24:00.731404          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:24:00.734639          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:24:02.743787          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:24:02.748837          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:24:02.752283          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:24:10.071680          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:24:10.075321          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:24:10.078333          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:26:22.636859 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:26:22.665864 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&150e5a2f&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 2
+00:26:22.665965 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+00:27:28.588711          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:27:28.593022          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:27:28.599032          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={300763af-5d6b-46e6-aa96-273eac15538a} aComponent={MachineWrap} aText={The machine is not mutable (state is Running)}, preserve=false aResultDetail=0
+00:31:35.382146 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:31:35.411012 USBPROXY Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#5&150e5a2f&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 2
+00:31:35.411125 USBPROXY usbLibGetDevices: Found 5 USB devices, 0 captured
+00:37:19.300905          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:37:19.304774          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:37:19.391155          Saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox" with version "1.19-windows"
+00:37:19.395088          Finished saving settings file "C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vbox"
+00:37:25.403746 main     VirtualBox: object deletion starts
+00:37:25.403788 main     ERROR [COM]: aRC=VBOX_E_OBJECT_IN_USE (0x80bb000c) aIID={ad47ad09-787b-44ab-b343-a082a3f2dfb1} aComponent={MediumWrap} aText={Medium 'C:\Users\User\Desktop\kali-linux-2024.1-virtualbox-amd64\kali-linux-2024.1-virtualbox-amd64.vdi' cannot be closed because it is still attached to 1 virtual machines}, preserve=false aResultDetail=0
+00:37:25.404584 main     HostDnsMonitor: shutting down ...
+00:37:25.404650 main     HostDnsMonitor: shut down
+00:37:25.405982 Watcher  ERROR [COM]: aRC=E_ACCESSDENIED (0x80070005) aIID={7682d5eb-f00e-44f1-8ca2-99d08b1cd607} aComponent={VirtualBoxWrap} aText={The object is not ready}, preserve=false aResultDetail=0
+00:37:25.406108 main     VirtualBox: object deleted
